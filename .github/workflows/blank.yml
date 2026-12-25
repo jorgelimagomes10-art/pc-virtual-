@@ -1,0 +1,24 @@
+
+name: PC Virtual
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pc-virtual:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Iniciar PC Virtual
+        run: |
+          echo "PC Virtual iniciado!"
+          echo "Sistema:"
+          uname -a
+          echo "Processador:"
+          lscpu
+          echo "Memoria:"
+          free -h
+          echo "Armazenamento:"
+          df -h
+          echo "Ambiente pronto!"
+          
